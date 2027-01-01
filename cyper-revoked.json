@@ -1,9 +1,3 @@
 {
-  "domains": {
-    "gp.venlixnodes.xyz": {
-      "action": "remove",
-      "reason": "paymet dues",
-      "at": "2027-01-01"
-    }
-  }
+  "domains": {}
 }
